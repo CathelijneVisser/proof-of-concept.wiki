@@ -13,4 +13,6 @@ De styling was bij dit project niet belangrijk dus ik heb alleen geschetst om te
 
 ## Intergreren:
 
+Ik heb mijn website live gezet door middel van cyclic. Ik had wat errors omdat ik een verkeerde link in mijn variables had gezet.
+
 ## Testen:
