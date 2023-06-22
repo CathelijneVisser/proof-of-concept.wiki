@@ -41,8 +41,53 @@ const data = data1.reduce((acc, item) => {
 }, [])
 ```
 
-Ik heb een tabel gemaakt waar alle data in word gezet
+Ik heb een tabel gemaakt waar alle data in word gezet en als de accommodatie niet beschikbaar is op een datum dan wordt het vakje rood en als het wel beschiktbaar is dan wordt het vakje groen.
 
+```js 
+<% 
+                    const dates=    
+                    ['25-11-2023', '02-12-2023' , '09-12-2023' , '16-12-2023' , '23-12-2023'
+                    , '30-12-2023' , '06-01-2024' , '13-01-2024' , '20-01-2024' , '27-01-2024' , '03-02-2024',
+                    '10-02-2024', '17-02-2024', '24-02-2024', '02-03-2024', '09-03-2024', '16-03-2024', 
+                    '23-03-2024', '30-03-2024', '06-04-2024', '13-04-2024', '20-04-2024', '27-04-2024' ];
+
+                   
+                        for(let i=0; i < dates.length; i++){
+                           
+                            if (info.departureDates.includes(dates[i])){
+                                %><td class="date" style="--bg-color: green;"><%= info.number %></td><%
+                            }
+                            else{
+                                %><td class="date" style="--bg-color: red;"><%= info.number %></td><%
+                            }
+                        }
+                        
+                   %>  
+```
+
+
+Ik heb een sorteer functie gemaakt die de data sorteert op alfabethische volgorde. 
+```js
+function sortData(sort_property){
+  data.sort(function (a, b) {
+    if (a[sort_property] < b[sort_property]) {
+      return -1
+    }
+    if (a[sort_property] > b[sort_property]) {
+      return 1 
+    }
+    return 0
+  })
+}
+```
+
+En ik heb een filterfunctie gemaakt waarin ik 
+
+```js
+  function filterData(filter, value){
+    return data.filter(a => a[filter] == value)
+  }
+```
 
 ## Intergreren:
 
