@@ -94,3 +94,16 @@ En ik heb een filterfunctie gemaakt waarin ik
 Ik heb mijn website live gezet door middel van cyclic. Ik had wat errors omdat ik een verkeerde link in mijn variables had gezet.
 
 ## Testen:
+![image](https://github.com/CathelijneVisser/proof-of-concept/assets/112855711/6ae82921-3223-4380-877f-3055226961f5)
+
+
+Ik heb een lighthouse test gedaan, waar een goede score uit kwam. 
+Maar je kan niet in de dropdowns komen door middel van een focus alleen maar met de hover dus dit moet nog aangepast worden. Ik heb hier geen tijd voor gehad dus ik heb er een issue voor aangemaakt. Je kan ook niet horizontaal door de tabel scrollen met de pijltjes toetsen. Hier heb ik ook een issue voor aangemaakt.
+
+Ik heb een html validator gedaan. In mijn linkjes wordt in de url spaties gebruikt omdat ik er data uit de API in zet. Ik weet niet hoe ik dit zou kunnen oplossen. En mijn section heeft geen title.
+
+
+![image](https://github.com/CathelijneVisser/proof-of-concept/assets/112855711/4afad79f-789f-4476-92b5-3859f8d7d918)
+
+Ik heb een performance test gedaan. Daaruit kwam een score van 99%. 
+
