@@ -7,6 +7,13 @@ Na afloop heb ik een debriefing geschreven en hebben we de debriefings binnen he
 
 De styling was bij dit project niet belangrijk dus ik heb alleen geschetst om te kijken wat er in de tabel moest komen en om aan de opdrachtgever het plan te kunnen laten zien. Ook heb ik een schets gemaakt over de zero state.
 
+![image](https://github.com/CathelijneVisser/proof-of-concept/assets/112855711/d15b6bf3-ad4b-4a16-b4d3-c9a2ab98f7ca)
+
+Dit is de eerste schets die ik gemakt heb om voor mijzelf uit te tekenen hoe het er uit ging zien.
+
+![image](https://github.com/CathelijneVisser/proof-of-concept/assets/112855711/b39a0507-1616-45bc-833c-38c8f260f5c0)
+Ik heb hier geschetst voor de zero state. Ik heb gekeken naar waar ik de tabel en title het beste neer kan zetten.
+
 ## Bouwen:
 
 Bij het opzetten van de data bleek data door hoe de API gestructueerd is er problemen waren met de data ophalen en laten zien in de html.
